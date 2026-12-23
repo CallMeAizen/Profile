@@ -1,76 +1,82 @@
-# Hi, I'm Mahmoud Ahmed 👋
+<div align="center">
 
-### Backend .NET Developer · C# · ASP.NET Core · PostgreSQL · Node.js
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:F59E0B&height=220&section=header&text=Mahmoud%20Ahmed&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Backend%20.NET%20Developer&descSize=20&descAlignY=57&animation=fadeIn" width="100%" alt="Mahmoud Ahmed, Backend .NET Developer" />
 
-I build backend systems with a focus on clear APIs, solid data modeling and secure access control. I work in **C#/.NET** and bring experience from the **Node.js/TypeScript** ecosystem.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&pause=1000&color=14B8A6&center=true&vCenter=true&width=600&lines=C%23+%7C+ASP.NET+Core+%7C+PostgreSQL;Clean+APIs+and+solid+data+modeling;Secure+access+with+JWT+and+RBAC;Open+to+backend+opportunities" alt="C#, ASP.NET Core, PostgreSQL. Open to backend opportunities." />
 
-🟢 **Open to Backend / .NET Developer opportunities**
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=githubpages&logoColor=white)](https://mahmoudamahmoud.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=githubpages&logoColor=white)](https://mahmoudamahmoud.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mahmoud-ahmed-67a584202/)
+![Open to work](https://img.shields.io/badge/Open_to_work-F59E0B?style=for-the-badge)
 
----
+</div>
+
+## 👨‍💻 About Me
+
+```csharp
+var mahmoud = new Developer
+{
+    Role      = "Backend .NET Developer",
+    Focus     = ["REST APIs", "Data modeling", "Authentication & authorization"],
+    AlsoUses  = ["Node.js", "Express", "TypeScript"],
+    Deepening = ["ASP.NET Core", "SQL Server", "Algorithms", "System design"],
+    OpenToWork = true
+};
+```
 
 ## 🛠️ Tech Stack
 
-**Backend**
+<div align="center">
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express,ts,postgres,docker,git,github&perline=9" alt="C#, .NET, Node.js, Express, TypeScript, PostgreSQL, Docker, Git, GitHub" />
 
-**Data**
+**ASP.NET Core** · **EF Core** · **TypeORM** · **JWT** · **RBAC**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![TypeORM](https://img.shields.io/badge/TypeORM-FE0803?style=flat-square&logo=typeorm&logoColor=white)
-
-**Security and tooling**
-
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![RBAC](https://img.shields.io/badge/RBAC-334155?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
+</div>
 
 ## 🚀 Featured Work
 
-**Project and Task Management API**
-`Express.js` `TypeScript` `PostgreSQL` `TypeORM`
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📋 Project & Task Management API
 A REST API with JWT authentication, role-based access control, Zod validation, pagination and cascading deletes.
 
-**AI-powered E-Learning Platform**
-`ASP.NET MVC` `C#`
+`Express` `TypeScript` `PostgreSQL` `TypeORM`
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 AI-powered E-Learning Platform
 A web-based learning platform with AI-powered features.
 
-**C# projects**
+`ASP.NET MVC` `C#`
 
-| Project | Description |
-|---|---|
-| [E-Commerce Store](https://github.com/CallMeAizen/E-Commerce-store) | Online store application |
-| [Mini Banking System](https://github.com/CallMeAizen/MiniBankingSystem) | Console-based banking system |
-| [Task Tracker](https://github.com/CallMeAizen/TaskTracker) | Task tracking application |
-| [Expense Tracker](https://github.com/CallMeAizen/ExpenseTracker) | Expense tracking application |
-| [GitHub User Activity](https://github.com/CallMeAizen/GitHubUserActivity) | GitHub user activity viewer |
+</td>
+</tr>
+</table>
 
----
-
-## 📚 Currently Deepening
-
-- ASP.NET Core and advanced C#
-- SQL Server database design
-- Algorithms, OOP and system design
+**More in C#:**
+[E-Commerce Store](https://github.com/CallMeAizen/E-Commerce-store) ·
+[Mini Banking System](https://github.com/CallMeAizen/MiniBankingSystem) ·
+[Task Tracker](https://github.com/CallMeAizen/TaskTracker) ·
+[Expense Tracker](https://github.com/CallMeAizen/ExpenseTracker) ·
+[GitHub User Activity](https://github.com/CallMeAizen/GitHubUserActivity)
 
 ## 🎓 Background
 
-- **B.Sc. in Management Technology and Information Systems**, Port Said University (2020–2024), GPA 3.5
+- **B.Sc. Management Technology and Information Systems**, Port Said University (2020–2024), GPA 3.5
 - **Mentor**, ECPC, Port Said University club (2022–2023)
 - **Certification:** Google Cybersecurity (Coursera)
 
----
+<div align="center">
 
-📫 **Hiring or collaborating?** [Send me a message on LinkedIn](https://www.linkedin.com/in/mahmoud-ahmed-67a584202/).
+### 🤝 Let's build something reliable
+
+**Hiring a backend developer?** [Message me on LinkedIn](https://www.linkedin.com/in/mahmoud-ahmed-67a584202/)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:F59E0B&height=110&section=footer" width="100%" alt="" />
+
+</div>
